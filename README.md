@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="images/campus-cover.jpg" alt="Borg Al Arab Technological University" width="100%">
-</p>
-
-<p align="center">
   <img src="images/nexus-logo.png" alt="NEXUS logo" width="140">
 </p>
 
@@ -18,6 +14,18 @@
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
   <img alt="Desktop" src="https://img.shields.io/badge/Desktop-Windows%20Agent-0078D6?style=for-the-badge&logo=windows&logoColor=white">
   <img alt="Status" src="https://img.shields.io/badge/Status-In%20Production-2ea44f?style=for-the-badge">
+</p>
+
+<p align="center">
+  <img alt="OSPF" src="https://img.shields.io/badge/OSPF-Multi--Area-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="EIGRP" src="https://img.shields.io/badge/EIGRP-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="BGP" src="https://img.shields.io/badge/BGP-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="VLAN" src="https://img.shields.io/badge/VLAN-802.1Q-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="STP" src="https://img.shields.io/badge/STP-PortFast_%2B_UplinkFast-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="EtherChannel" src="https://img.shields.io/badge/EtherChannel-LACP-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="FHRP" src="https://img.shields.io/badge/FHRP-HSRP_%C2%B7_VRRP_%C2%B7_GLBP-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="DHCP" src="https://img.shields.io/badge/DHCP-Snooping_%2B_DAI-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="Security" src="https://img.shields.io/badge/Security-ACL_%C2%B7_AAA_%C2%B7_VPN-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
 </p>
 
 ---
@@ -40,6 +48,10 @@ Everything starts from one home screen. The main console ties the four systems t
 ## The network behind it
 
 NEXUS runs on infrastructure that I designed and set up for the university's labs:
+
+![CLI configuration of the campus switch fabric](images/cli-configuration.png)
+
+*CLI session on the switching fabric: lab and service VLANs (lab networks, voice, cameras, management, servers) provisioned and verified on the wire.*
 
 - **3 Cisco routers** and **38 switches**
 - **6 labs** with **120 workstations**
@@ -185,6 +197,12 @@ Every machine that touches NEXUS is bound to a **hardware ID (HWID)**. When a de
 - **Desktop:** pywebview (server console), Windows client agents for device control
 - **Frontend:** vanilla HTML/CSS/JavaScript
 - **Reporting:** pandas + openpyxl Excel exports
+- **Network:**
+  - **Switching:** VLANs and SVI inter-VLAN routing, 802.1Q trunking, STP/RSTP with PortFast and UplinkFast, EtherChannel (LACP/PAgP), DTP/VTP
+  - **Routing:** multi-area OSPF, static and default routing, EIGRP, RIP, BGP fundamentals
+  - **Services:** DHCP, DNS, redundant gateways (HSRP, VRRP, GLBP), Windows Server (AD DS, GPO, DNS/DHCP)
+  - **Security:** extended ACLs, port security with MAC-sticky learning, DHCP snooping and Dynamic ARP Inspection, AAA, VPN, IPS/IDS
+  - **Tools:** Cisco IOS CLI, Linux (RHEL, Ubuntu, Kali), Wireshark
 
 ## Privacy
 
